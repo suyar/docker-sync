@@ -37,7 +37,7 @@ jobs:
           - "8.4"
           - "8.4.9"
           - "8.6"
-          - "8.6.9"
+          - "8.6.10"
 
     steps:
       - name: Install skopeo
